@@ -1,4 +1,4 @@
-# 🚀 LifeOS — Your Personal Life Operating System
+# 🚀 LifeSync — Your Personal Life Operating System
 
 <p align="center">
   <b>One platform. One brain. One life.</b><br>
@@ -30,7 +30,7 @@ Life isn't disconnected—but our apps are.
 
 # 💡 The Solution
 
-**LifeOS** is an AI-powered Personal Life Operating System.
+**LifeSync** is an AI-powered Personal Life Operating System.
 
 Instead of managing separate apps, LifeOS creates one connected ecosystem where every part of your life works together.
 
@@ -105,7 +105,7 @@ Track:
 * Interview preparation
 * Learning analytics
 
-LifeOS recommends what to learn next based on your goals.
+LifeSync recommends what to learn next based on your goals.
 
 ---
 
@@ -129,19 +129,19 @@ Monitor:
 * Habits
 * Mood
 
-LifeOS discovers patterns between your health and productivity.
+LifeSync discovers patterns between your health and productivity.
 
 ---
 
 ## 📖 Journal
 
-Maintain a personal journal while LifeOS identifies recurring thoughts, emotional trends, and personal growth over time.
+Maintain a personal journal while LifeSync identifies recurring thoughts, emotional trends, and personal growth over time.
 
 ---
 
 ## 🤖 Life Intelligence Engine
 
-The heart of LifeOS.
+The heart of LifeSync.
 
 Instead of functioning like a chatbot, the Intelligence Engine continuously analyzes your data and provides contextual recommendations.
 
@@ -265,22 +265,15 @@ Examples:
 
 ---
 
-# 🎯 Why LifeOS?
+# 🎯 Why LifeSync?
 
 Most productivity tools help you organize information.
 
-LifeOS helps you understand it.
+LifeSync helps you understand it.
 
 By connecting your goals, learning, work, health, finances, and daily activities into one intelligent ecosystem, LifeOS transforms scattered information into meaningful action.
 
 ---
-
-# 🌱 Current Status
-
-🚧 **Actively under development**
-
-The long-term vision is to build a scalable platform that evolves from a personal productivity tool into a true **Life Operating System** used every day.
-
 ---
 
 # 👩‍💻 Author
